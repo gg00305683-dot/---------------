@@ -1,0 +1,299 @@
+/* ОСНОВА */
+
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+html {
+scroll-behavior: smooth;
+}
+
+body {
+background: #080808;
+color: white;
+font-family: Arial, sans-serif;
+}
+
+
+/* ШАПКА */
+
+header {
+min-height: 85px;
+display: flex;
+align-items: center;
+justify-content: space-between;
+padding: 20px 8%;
+background: #101010;
+border-bottom: 1px solid #5b0808;
+}
+
+.logo {
+display: flex;
+align-items: center;
+gap: 12px;
+color: #d00000;
+font-size: 20px;
+font-weight: bold;
+letter-spacing: 2px;
+text-shadow: 0 0 12px red;
+}
+
+.logo img {
+width: 45px;
+height: 60px;
+object-fit: cover;
+border: 1px solid #850000;
+}
+
+nav {
+display: flex;
+flex-wrap: wrap;
+gap: 20px;
+}
+
+nav a {
+color: white;
+text-decoration: none;
+transition: .3s;
+}
+
+nav a:hover {
+color: red;
+}
+
+
+/* ГЛАВНАЯ */
+
+.hero {
+min-height: 600px;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+text-align: center;
+padding: 40px 20px;
+
+background:
+linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.9)),
+url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1600')
+center/cover;
+}
+
+.hero h1 {
+font-size: clamp(38px, 7vw, 75px);
+color: #d00000;
+text-shadow: 0 0 25px #a00000;
+margin-bottom: 20px;
+}
+
+.hero p {
+font-size: 19px;
+color: #ccc;
+max-width: 600px;
+line-height: 1.6;
+}
+
+.btn {
+margin-top: 30px;
+padding: 15px 35px;
+background: #a00000;
+color: white;
+border: none;
+text-decoration: none;
+font-size: 16px;
+cursor: pointer;
+transition: .3s;
+}
+
+.btn:hover {
+background: #e00000;
+box-shadow: 0 0 25px red;
+transform: scale(1.05);
+}
+
+
+/* СЕКЦИИ */
+
+section {
+padding: 75px 10%;
+text-align: center;
+scroll-margin-top: 20px;
+}
+
+section h2 {
+font-size: 35px;
+color: #d00000;
+margin-bottom: 30px;
+}
+
+
+/* О СЕРИАЛЕ */
+
+.about p {
+color: #bbb;
+font-size: 18px;
+line-height: 1.8;
+max-width: 800px;
+margin: auto;
+}
+
+
+/* КАРТОЧКИ */
+
+.cards {
+display: grid;
+grid-template-columns: repeat(
+auto-fit,
+minmax(220px, 1fr)
+);
+gap: 25px;
+}
+
+.card {
+background: #151515;
+padding: 25px 20px;
+border: 1px solid #400000;
+border-radius: 8px;
+transition: .3s;
+}
+
+.card:hover {
+transform: translateY(-8px);
+border-color: red;
+box-shadow: 0 0 20px #500000;
+}
+
+.card h3 {
+color: #e00000;
+margin-bottom: 15px;
+}
+
+.card p {
+color: #aaa;
+line-height: 1.6;
+}
+
+
+/* ФОТО АКТЁРОВ */
+
+.actor-photo {
+width: 100%;
+height: 280px;
+object-fit: cover;
+border-radius: 5px;
+margin-bottom: 20px;
+transition: transform .4s;
+}
+
+#actors .card {
+overflow: hidden;
+}
+
+#actors .card:hover .actor-photo {
+transform: scale(1.04);
+}
+
+
+/* ТЕЛЕФОН */
+
+.phone {
+font-size: 65px;
+margin: 20px;
+animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+from {
+text-shadow: 0 0 5px red;
+}
+
+to {
+text-shadow: 0 0 30px red;
+}
+}
+
+
+/* ССЫЛКА НА АКТЁРОВ */
+
+.cast-link {
+margin-top: 30px;
+}
+
+.cast-link a {
+color: red;
+text-decoration: none;
+}
+
+.cast-link a:hover {
+color: white;
+}
+
+
+/* ИСТОРИИ */
+
+#shooters {
+background: #100707;
+}
+
+#shooters .card {
+margin-bottom: 20px;
+}
+
+.warning {
+color: #d00000;
+margin-top: 25px;
+}
+
+
+/* ПРАВИЛА */
+
+#rules {
+background: #090909;
+}
+
+
+/* ПОДВАЛ */
+
+footer {
+background: #101010;
+padding: 30px;
+text-align: center;
+color: #666;
+border-top: 1px solid #400000;
+line-height: 2;
+}
+
+
+/* МОБИЛЬНАЯ ВЕРСИЯ */
+
+@media(max-width: 650px) {
+
+header {
+flex-direction: column;
+gap: 20px;
+padding: 20px;
+}
+
+nav {
+justify-content: center;
+gap: 12px;
+}
+
+nav a {
+font-size: 13px;
+}
+
+section {
+padding: 50px 6%;
+}
+
+.hero {
+min-height: 500px;
+}
+
+.hero h1 {
+font-size: 38px;
+}
+}

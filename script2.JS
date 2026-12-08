@@ -21,7 +21,7 @@ form.addEventListener('submit', function(event) {
     console.log('Username:', username);
 
     setTimeout(function() {
-        window.location.href = 'index.HTML';
+        window.location.href = 'indexe.HTML';
     }, 1000);
 
 });

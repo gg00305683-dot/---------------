@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../калькулятор"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "Бар один звонок"
+	}
+}
